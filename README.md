@@ -41,10 +41,13 @@ My ongoing practice with data structures and algorithms in C++.
 
 <div align="center">
 
-[![Ankuj's GitHub stats](https://github-readme-stats.vercel.app/api?username=ankuj07&show_icons=true&hide_border=true&theme=tokyonight)](https://github.com/ankuj07)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ankuj07&layout=compact&hide_border=true&theme=tokyonight)](https://github.com/ankuj07)
+[![GitHub followers](https://img.shields.io/github/followers/ankuj07?style=for-the-badge&logo=github&label=Followers)](https://github.com/ankuj07?tab=followers)
+[![Thumblify stars](https://img.shields.io/github/stars/ankuj07/thumblify?style=for-the-badge&logo=github&label=Thumblify%20stars)](https://github.com/ankuj07/thumblify)
+[![Thumblify language](https://img.shields.io/github/languages/top/ankuj07/thumblify?style=for-the-badge&label=Main%20project%20language)](https://github.com/ankuj07/thumblify)
 
 </div>
+
+> The previous stats cards used a shared image service that can be unavailable or rate-limited. These badges use Shields.io and link directly to the corresponding GitHub pages.
 
 ## 🌱 What I’m focused on
 
