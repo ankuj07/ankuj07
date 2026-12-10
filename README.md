@@ -1,65 +1,64 @@
 <div align="center">
 
-# Hey, I'm Ankuj 👋
+![Ankuj Matre — Ideas into useful software](./profile-banner.svg)
 
-### Developer in the making · Building useful things, one project at a time
+**B.Tech CSE** &nbsp;·&nbsp; **MERN Stack** &nbsp;·&nbsp; **Aspiring Software Engineer**
 
-I enjoy turning ideas into working web projects and learning by building, debugging, and improving.
+I like turning a rough idea into something real: thoughtful interfaces, useful features, and full-stack projects that solve a problem.
 
-[![GitHub](https://img.shields.io/badge/GitHub-ankuj07-181717?style=for-the-badge&logo=github)](https://github.com/ankuj07)
+[LinkedIn](https://www.linkedin.com/in/ankuj-matre-549293287/) &nbsp;·&nbsp; [X](https://x.com/Ankuj07) &nbsp;·&nbsp; [Browse my repositories](https://github.com/ankuj07?tab=repositories)
 
 </div>
 
 ---
 
-## 🧰 Tech I work with
+## 01 / The builder
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=fff" alt="C++" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=fff" alt="Node.js" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=fff" alt="MongoDB" />
+Currently building web projects and strengthening my foundations in **JavaScript, TypeScript, and C++**. I learn by shipping, debugging, and making the next version better.
+
+## 02 / Selected work
+
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <a href="https://github.com/ankuj07/thumblify">
+        <img src="https://raw.githubusercontent.com/ankuj07/thumblify/main/screenshots/home.png" width="100%" alt="Thumblify app preview" />
+      </a>
+      <h3>✦ Thumblify</h3>
+      <p>An AI-powered YouTube thumbnail maker built with the MERN stack and Stability AI. Turn a video idea into a ready-to-use visual.</p>
+      <p><a href="https://thumblify-woad-nine.vercel.app">↗ Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/ankuj07/thumblify">Source code</a></p>
+    </td>
+    <td width="38%" valign="top">
+      <h3>✦ Expense Tracker</h3>
+      <p>A responsive, no-fuss way to track income and expenses. Transactions stay saved in the browser.</p>
+      <p><a href="https://exepensetrackers.netlify.app/">↗ Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/ankuj07/Exepense-Tracker">Source code</a></p>
+      <hr />
+      <h3>✦ DSA Journey</h3>
+      <p>My C++ problem-solving log: concepts, practice, and steady progress toward stronger fundamentals.</p>
+      <p><a href="https://github.com/ankuj07/dsa-journy">Explore the repo ↗</a></p>
+    </td>
+  </tr>
+</table>
+
+## 03 / Tools in my kit
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,cpp,html,css,git&perline=10&theme=dark" alt="JavaScript, TypeScript, React, Node.js, Express, MongoDB, C++, HTML, CSS, and Git" />
+  </a>
 </p>
 
-## 🚀 Featured projects
+## 04 / What’s next
 
-### 🎨 [Thumblify](https://github.com/ankuj07/thumblify)
-An AI-powered YouTube thumbnail generator built with the MERN stack and Stability AI.  
-**[Open live demo →](https://thumblify-woad-nine.vercel.app)**
-
-### 💸 [Expense Tracker](https://github.com/ankuj07/Exepense-Tracker)
-A responsive app for tracking income and expenses, with transactions saved in your browser.  
-**[Open live demo →](https://exepensetrackers.netlify.app/)**
-
-### 🧠 [DSA Journey](https://github.com/ankuj07/dsa-journy)
-My ongoing practice with data structures and algorithms in C++.
-
-## 📊 GitHub at a glance
+- Build more useful full-stack projects
+- Get sharper with JavaScript, TypeScript, and C++ DSA
+- Keep turning what I learn into things people can try
 
 <div align="center">
 
-[![GitHub followers](https://img.shields.io/github/followers/ankuj07?style=for-the-badge&logo=github&label=Followers)](https://github.com/ankuj07?tab=followers)
-[![Thumblify stars](https://img.shields.io/github/stars/ankuj07/thumblify?style=for-the-badge&logo=github&label=Thumblify%20stars)](https://github.com/ankuj07/thumblify)
-[![Thumblify language](https://img.shields.io/github/languages/top/ankuj07/thumblify?style=for-the-badge&label=Main%20project%20language)](https://github.com/ankuj07/thumblify)
+**Curious about what I’m building?**  
+[Explore my projects](https://github.com/ankuj07?tab=repositories) &nbsp;·&nbsp; [Say hello on LinkedIn](https://www.linkedin.com/in/ankuj-matre-549293287/)
 
-</div>
-
-> The previous stats cards used a shared image service that can be unavailable or rate-limited. These badges use Shields.io and link directly to the corresponding GitHub pages.
-
-## 🌱 What I’m focused on
-
-- Building practical projects and improving them with each iteration
-- Strengthening my JavaScript and TypeScript skills
-- Practicing problem-solving through DSA in C++
-
----
-
-<div align="center">
-
-**Thanks for stopping by!**  
-[Explore my repositories](https://github.com/ankuj07?tab=repositories) · [View my profile](https://github.com/ankuj07)
+<sub>Built with curiosity. Improved one commit at a time.</sub>
 
 </div>
