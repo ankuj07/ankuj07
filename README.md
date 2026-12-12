@@ -30,7 +30,7 @@ Currently building web projects and strengthening my foundations in **JavaScript
     </td>
     <td width="38%" valign="top">
       <h3>✦ Expense Tracker</h3>
-      <p>A responsive, no-fuss way to track income and expenses. Transactions stay saved in the browser.</p>
+      <p>A clean income and expense tracker that updates your balance as you add transactions.</p>
       <p><a href="https://exepensetrackers.netlify.app/">↗ Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/ankuj07/Exepense-Tracker">Source code</a></p>
       <hr />
       <h3>✦ DSA Journey</h3>
@@ -53,6 +53,7 @@ Currently building web projects and strengthening my foundations in **JavaScript
 - Build more useful full-stack projects
 - Get sharper with JavaScript, TypeScript, and C++ DSA
 - Keep turning what I learn into things people can try
+- Document JavaScript practice and C++ problem solving in public
 
 <div align="center">
 
